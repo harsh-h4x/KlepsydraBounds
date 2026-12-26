@@ -1,0 +1,23 @@
+{
+  "notice": "Fictional incident timeline; assumptions supplied by the caller.",
+  "a": {
+    "earliest": "2026-12-26T11:59:59.000Z",
+    "latest": "2026-12-26T11:59:59.800Z"
+  },
+  "b": {
+    "earliest": "2026-12-26T12:00:00.050Z",
+    "latest": "2026-12-26T12:00:00.750Z"
+  },
+  "c": null,
+  "d": {
+    "earliest": "2026-12-26T11:59:59.500Z",
+    "latest": "2026-12-26T11:59:59.700Z"
+  },
+  "aToB": "before",
+  "aToBDelta": {
+    "minMs": 250,
+    "maxMs": 1750
+  },
+  "aToC": "undetermined",
+  "aToD": "overlap"
+}

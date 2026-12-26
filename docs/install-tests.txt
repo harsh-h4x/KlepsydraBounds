@@ -1,0 +1,52 @@
+CommonJS install entry verified
+ESM install entry verified
+✔ explicit UTC milliseconds (1.28684ms)
+✔ zone conversion and fraction (0.229446ms)
+✔ leap day accepted (0.128754ms)
+✔ reject invalid ISO "2026-02-29T00:00:00Z" (0.263307ms)
+✔ reject invalid ISO "2100-02-29T00:00:00Z" (0.084437ms)
+✔ reject invalid ISO "2026-04-31T00:00:00Z" (0.069164ms)
+✔ reject invalid ISO "2026-12-26T24:00:00Z" (0.052439ms)
+✔ reject invalid ISO "2026-12-26T00:00:60Z" (0.051658ms)
+✔ reject invalid ISO "2026-12-26T00:00:00" (0.078488ms)
+✔ reject invalid ISO "2026-12-26" (0.122164ms)
+✔ reject invalid ISO "2026-12-26T00:00:00.1234Z" (5.355554ms)
+✔ reject invalid ISO "2026-12-26T00:00:00-00:00" (0.155775ms)
+✔ reject invalid ISO "2026-12-26T00:00:00+14:01" (0.053521ms)
+✔ reject invalid ISO "2026-12-26T00:00:00+00:60" (0.039079ms)
+✔ reject invalid ISO "1970-01-01T00:00:00+00:01" (0.069936ms)
+✔ reject invalid ISO "9999-12-31T23:59:59-01:00" (0.05288ms)
+✔ reject invalid ISO "2026-12-26T12:00:00Z\n" (0.038598ms)
+✔ reject invalid ISO 42 (0.030325ms)
+✔ reject invalid ISO {} (5.830148ms)
+✔ reject invalid ISO "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ (0.477339ms)
+✔ fast clock corrected earlier (1.89732ms)
+✔ slow clock corrected later (0.166892ms)
+✔ null unknown propagates (0.468436ms)
+✔ unknown does not hide malformed timestamp or window (0.140351ms)
+✔ reject malformed calibration {"offsetMinMs":5,"offsetMaxMs":4,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.307013ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":0,"uncertaintyBeforeMs":-1,"uncertaintyAfterMs":0} (0.068583ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":604800001,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.047211ms)
+✔ reject malformed calibration {"offsetMinMs":0.5,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.075553ms)
+✔ reject malformed calibration {"offsetMinMs":null,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.055043ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":null} (0.673625ms)
+✔ reject malformed calibration {"offsetMinMs":"0","offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.066701ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0,"extra":1} (0.13263ms)
+✔ reject malformed calibration {} (0.051538ms)
+✔ reject malformed calibration undefined (0.056405ms)
+✔ reject accessor calibration without invoking accessor (0.3646ms)
+✔ reject out of range window after adjustment (0.123306ms)
+✔ explicit endpoints and ISO display (0.908269ms)
+✔ conservative inclusive boundaries (0.124818ms)
+✔ delta interval and polarity (0.312321ms)
+✔ invalid windows (0.203948ms)
+✔ exhaustive small integer endpoint property (13.769248ms)
+✔ CommonJS parity (6.71974ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 295.286442

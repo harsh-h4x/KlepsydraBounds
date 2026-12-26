@@ -1,0 +1,55 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> klepsydrabounds@0.1.0 test
+> node --test test/*.test.js
+
+✔ explicit UTC milliseconds (1.311777ms)
+✔ zone conversion and fraction (0.228665ms)
+✔ leap day accepted (0.291459ms)
+✔ reject invalid ISO "2026-02-29T00:00:00Z" (0.243807ms)
+✔ reject invalid ISO "2100-02-29T00:00:00Z" (0.084277ms)
+✔ reject invalid ISO "2026-04-31T00:00:00Z" (0.065739ms)
+✔ reject invalid ISO "2026-12-26T24:00:00Z" (0.055324ms)
+✔ reject invalid ISO "2026-12-26T00:00:60Z" (0.057667ms)
+✔ reject invalid ISO "2026-12-26T00:00:00" (0.077457ms)
+✔ reject invalid ISO "2026-12-26" (0.121753ms)
+✔ reject invalid ISO "2026-12-26T00:00:00.1234Z" (0.060882ms)
+✔ reject invalid ISO "2026-12-26T00:00:00-00:00" (0.051327ms)
+✔ reject invalid ISO "2026-12-26T00:00:00+14:01" (0.043165ms)
+✔ reject invalid ISO "2026-12-26T00:00:00+00:60" (0.034723ms)
+✔ reject invalid ISO "1970-01-01T00:00:00+00:01" (0.036665ms)
+✔ reject invalid ISO "9999-12-31T23:59:59-01:00" (0.033581ms)
+✔ reject invalid ISO "2026-12-26T12:00:00Z\n" (0.025788ms)
+✔ reject invalid ISO 42 (0.023836ms)
+✔ reject invalid ISO {} (0.023025ms)
+✔ reject invalid ISO "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ (0.024376ms)
+✔ fast clock corrected earlier (0.893838ms)
+✔ slow clock corrected later (0.209576ms)
+✔ null unknown propagates (0.217778ms)
+✔ unknown does not hide malformed timestamp or window (0.188764ms)
+✔ reject malformed calibration {"offsetMinMs":5,"offsetMaxMs":4,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.070696ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":0,"uncertaintyBeforeMs":-1,"uncertaintyAfterMs":0} (0.036706ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":604800001,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.028152ms)
+✔ reject malformed calibration {"offsetMinMs":0.5,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.022815ms)
+✔ reject malformed calibration {"offsetMinMs":null,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.036445ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":null} (0.031077ms)
+✔ reject malformed calibration {"offsetMinMs":"0","offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0} (0.024046ms)
+✔ reject malformed calibration {"offsetMinMs":0,"offsetMaxMs":0,"uncertaintyBeforeMs":0,"uncertaintyAfterMs":0,"extra":1} (0.023355ms)
+✔ reject malformed calibration {} (0.02673ms)
+✔ reject malformed calibration undefined (0.025418ms)
+✔ reject accessor calibration without invoking accessor (0.106921ms)
+✔ reject out of range window after adjustment (0.06658ms)
+✔ explicit endpoints and ISO display (0.466283ms)
+✔ conservative inclusive boundaries (0.14631ms)
+✔ delta interval and polarity (0.097226ms)
+✔ invalid windows (0.357659ms)
+✔ exhaustive small integer endpoint property (10.812731ms)
+✔ CommonJS parity (1.460862ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 183.856001

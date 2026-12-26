@@ -1,0 +1,23 @@
+{
+  "name": "klepsydrabounds",
+  "version": "0.1.0",
+  "description": "Offline UTC uncertainty windows and conservative incident timestamp ordering",
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+      "require": { "types": "./src/index.d.cts", "default": "./src/index.cjs" }
+    }
+  },
+  "files": ["src/", "examples/", "README.md", "LICENSE", "SECURITY.md", "CONTRIBUTING.md"],
+  "scripts": {"test": "node --test test/*.test.js", "demo": "node examples/demo.js"},
+  "engines": {"node": ">=18"},
+  "license": "MIT",
+  "author": "Harsh Sharma",
+  "repository": {"type": "git", "url": "git+https://github.com/harsh-h4x/KlepsydraBounds.git"},
+  "bugs": {"url": "https://github.com/harsh-h4x/KlepsydraBounds/issues"},
+  "keywords": ["timestamp", "clock-skew", "incident-response", "uncertainty", "utc"]
+}
