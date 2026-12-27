@@ -1,8 +1,6 @@
 # KlepsydraBounds
 
-Local, dependency-free UTC timestamp uncertainty arithmetic for incident analysts and software reliability engineers. Named for an ancient water-clock motif.
-
-When two events occur on clocks with different error bounds, comparing displayed timestamp strings can produce false confidence. KlepsydraBounds calculates possible reference-UTC windows using **caller-supplied** calibration bounds, and reports conservative ordering.
+A dependency-free JavaScript library for comparing event times when clocks have different error bounds. Calculates possible UTC windows from caller-supplied calibration bounds and reports conservative event ordering. Named for the ancient water clock.
 
 ## Install and use
 
