@@ -61,6 +61,10 @@ The uncertainty term describes all additional error attributed to the reported o
 
 `before` means every possible A timestamp precedes every possible B timestamp, conditional on the supplied bounds. `after` is its inverse. `overlap` means the **uncertainty windows intersect**, including when boundaries touch. It does not establish simultaneous events, actual overlap in activity, or causality. `undetermined` means at least one window is explicitly unknown. Invalid data throws rather than producing a false ordering.
 
+## Classroom example
+
+[Which event happened first?](docs/clock-ordering-lab.md) is a verified two-minute exercise connecting timestamp uncertainty with evidence-grounded reporting.
+
 ## Scope and limitations
 
 Strict ISO subset: four-digit years 1970–9999, seconds required, zero to three fractional digits, uppercase T/Z, or explicit numeric offset up to ±14:00 (rejects unknown -00:00). No leap seconds, 24:00, local-time guesses, nanosecond rounding, timezone names, pre-1970 values, or timestamps that normalize beyond the supported UTC range. Adjustment components are bounded to seven days each and must be integer milliseconds. Resulting bounds must also remain representable in the UTC range. Object inputs must contain exactly the documented plain own data properties. This is not a sandbox for untrusted executable JS or proxies.
