@@ -27,3 +27,26 @@ jobs:
           npm install --offline --ignore-scripts --no-audit --no-fund "$ROOT/klepsydrabounds-0.1.0.tgz"
           node -e 'const a=require("klepsydrabounds"); if (a.parseTimestamp("1970-01-01T00:00:00Z")!==0) process.exit(1)'
           node --input-type=module -e 'import {parseTimestamp} from "klepsydrabounds"; if(parseTimestamp("1970-01-01T00:00:00Z")!==0) process.exit(1)'
+      - name: Packed TypeScript ESM and CommonJS consumer
+        run: |
+          ROOT="$PWD"
+          TMP="$(mktemp -d)"
+          cd "$TMP"
+          npm init -y
+          npm install --ignore-scripts --no-audit --no-fund "$ROOT/klepsydrabounds-0.1.0.tgz" typescript@5.7.3
+          cat > consumer.mts <<'EOF'
+          import {fromObservation, classify, type TimeWindow, type Calibration, type Order} from "klepsydrabounds";
+          const calibration: Calibration = {offsetMinMs: 0, offsetMaxMs: 0, uncertaintyBeforeMs: 0, uncertaintyAfterMs: 0};
+          const a: TimeWindow = fromObservation("2026-12-26T12:00:00Z", calibration);
+          const b: null = fromObservation("2026-12-26T12:00:01Z", null);
+          const result: Order = classify(a, b);
+          if (result !== "undetermined") throw Error("Unexpected ordering");
+          EOF
+          cat > consumer.cts <<'EOF'
+          import library = require("klepsydrabounds");
+          const a: number = library.parseTimestamp("1970-01-01T00:00:00Z");
+          if (a !== 0) throw Error("Unexpected epoch");
+          EOF
+          ./node_modules/.bin/tsc --strict --module NodeNext --moduleResolution NodeNext --target ES2022 consumer.mts consumer.cts
+          node consumer.mjs
+          node consumer.cjs
